@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "P2",
+    "slug": "p2",
+    "version": "1.0.0",
+    "sdkVersion": "56.0.0",
+    "platforms": ["ios", "android", "web"],
+    "jsEngine": "hermes",
+    "assetBundlePatterns": ["**/*"],
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "cli": {
+    "requireCommitMessage": false
+  },
+  "developmentClient": false
+}

@@ -1,0 +1,253 @@
+Aplicativo Controle de Gastos 
+OBJETIVO DA AVALIAÇÃO 
+Desenvolver um aplicativo mobile utilizando React Native capaz de realizar o  cadastro, listagem e armazenamento local de gastos pessoais. O objetivo desta avaliação é verificar a capacidade do aluno em aplicar, na prática,  os conceitos estudados durante o semestre, incluindo: 
+• sintaxe JavaScript; 
+• tipos de variáveis; 
+• operadores; 
+• funções; 
+• listas; 
+• objetos; 
+• gerenciamento de estado com useState; 
+• estruturação de projeto; 
+• construção de interfaces; 
+• estilização com StyleSheet; 
+• navegação entre telas utilizando React Navigation; 
+• manipulação da toolbar; 
+• persistência de dados utilizando SQLite; 
+• organização e funcionamento geral da aplicação. 
+REGRAS GERAIS 
+• A atividade: 
+o individualmente;  
+• O aplicativo deverá ser desenvolvido utilizando: 
+o React Native; 
+o JavaScript; 
+o componentes funcionais. 
+• Não será permitido: 
+o copiar projetos prontos ou do colega; 
+o copiar layouts prontos ou do colega;
+o utilizar templates completos da internet; 
+o compartilhar código entre grupos. 
+o Pouca estilização ou simples 
+o Caso seja identificado alguma semelhança, copia ou plagio, a  atividade será zerada 
+• O aplicativo deverá funcionar corretamente. 
+• A entrega deverá conter: 
+o link do GitHub. 
+• O professor poderá testar o funcionamento: 
+o Baixando o projeto link do GitHub; 
+TEMA DA APLICAÇÃO 
+O aplicativo deverá permitir que o usuário registre e acompanhe seus gastos  pessoais. 
+Exemplos: 
+• alimentação; 
+• transporte; 
+• lazer; 
+• estudos; 
+• contas domésticas; 
+• saúde. 
+FUNCIONALIDADES 
+A aplicação deverá possuir obrigatoriamente as funcionalidades descritas abaixo. 
+1. TELA INICIAL — LISTAGEM DE GASTOS 
+A aplicação deverá possuir uma tela principal responsável por listar os gastos  cadastrados. 
+A tela deverá conter: 
+• título da aplicação na toolbar; 
+• botão para adicionar novo gasto; 
+• listagem dos gastos cadastrados;
+• exibição organizada das informações; 
+• estilização adequada. 
+Cada item da lista deverá exibir: 
+Informação 
+Obrigatório
+Descrição do gasto 
+Sim
+Categoria 
+Sim
+Valor 
+Sim
+Data 
+Sim
+
+
+
+A listagem deverá utilizar: 
+• FlatList 
+Conceitos avaliados nesta etapa 
+• Sintaxe React Native 
+• Estruturas de dados (listas) 
+• Objetos 
+• FlatList 
+• Organização visual 
+• StyleSheet 
+• Navegação 
+• Toolbar 
+2. TELA DE CADASTRO DE GASTOS 
+A aplicação deverá possuir uma tela específica para cadastro de novos gastos. 
+Campos obrigatórios
+Campo 
+Tipo
+Descrição 
+Texto
+Categoria 
+Texto
+Valor 
+Numérico
+
+
+
+Data 
+Texto ou Data
+
+
+
+Regras obrigatórias 
+• Todos os campos devem ser preenchidos; 
+• O valor deverá ser maior que zero; 
+• O sistema deverá validar os dados antes de salvar; • Após salvar: 
+o o gasto deverá ser armazenado no banco SQLite; o o usuário deverá retornar para a tela principal. 
+Componentes obrigatórios 
+A tela deverá utilizar: 
+• View 
+• Text 
+• TextInput 
+• TouchableOpacity ou Pressable 
+Gerenciamento de estado 
+Os dados digitados deverão ser controlados utilizando: • useState 
+Conceitos utilizados nesta etapa 
+• Variáveis 
+• Operadores 
+• Funções 
+• useState 
+• Manipulação de formulários 
+• Componentes React Native 
+• Eventos 
+• Estruturas condicionais 
+3. NAVEGAÇÃO ENTRE TELAS
+A aplicação deverá possuir navegação entre telas utilizando obrigatoriamente: • React Navigation 
+Requisitos obrigatórios 
+O aluno deverá: 
+• configurar o NavigationContainer; 
+• utilizar Stack Navigator; 
+• criar rotas para as telas; 
+• navegar utilizando botões; 
+• configurar títulos da toolbar. 
+Fluxo esperado 
+Tela Inicial -> Botão “Novo Gasto” -> Tela Cadastro -> Salvar gasto -> Retornar  automaticamente para Tela Inicial 
+Conceitos utilizados nesta etapa 
+• Navegação 
+• Estrutura de diretórios 
+• Organização do projeto 
+• Toolbar 
+• Construção de telas 
+4. PERSISTÊNCIA DE DADOS COM SQLITE 
+A aplicação deverá armazenar os dados localmente utilizando SQLite. 
+Bibliotecas permitidas 
+O aluno poderá utilizar: 
+• SQLite. 
+O sistema deverá obrigatoriamente: 
+• criar banco de dados; 
+• criar tabela;
+• inserir registros; 
+• listar registros; 
+• recuperar dados ao abrir o aplicativo. 
+Estrutura mínima esperada da tabela 
+Campo 
+Tipo
+id 
+INTEGER
+descricao 
+TEXT
+categoria 
+TEXT
+valor 
+REAL
+data 
+TEXT
+
+
+
+Funcionamento esperado 
+• Ao salvar um gasto: 
+o os dados deverão ser gravados no banco; 
+• Ao abrir a aplicação: 
+o os dados já cadastrados deverão aparecer automaticamente. 
+Conceitos utilizados nesta etapa 
+• SQLite 
+• Persistência local 
+• Funções 
+• Manipulação de dados 
+• Ciclo de vida da aplicação 
+5. INTERFACE E ESTILIZAÇÃO 
+A aplicação deverá possuir uma interface organizada e funcional. 
+A estilização deverá utilizar obrigatoriamente: 
+• StyleSheet 
+Requisitos
+• alinhamento correto dos componentes; • utilização de cores; 
+• espaçamento adequado; 
+• legibilidade; 
+• organização visual; 
+• toolbar estilizada. 
+Conceitos utilizados nesta etapa 
+• StyleSheet 
+• Interface gráfica 
+• Layout 
+6. ESTRUTURAÇÃO DO PROJETO 
+O projeto deverá estar organizado em pastas. 
+Estrutura sugerida 
+/src 
+• screens 
+o HomeScreen.js 
+o AddExpenseScreen.js 
+• components 
+o ExpenseItem.js 
+• database 
+o database.js 
+• navigation 
+o routes.js 
+• styles 
+o styles.js
+• assets 
+7. CONCEITOS OBRIGATÓRIOS QUE DEVEM APARECER NO PROJETO O aluno deverá demonstrar conhecimento nos seguintes conteúdos: 
+Conteúdo 
+Obrigatório
+Sintaxe JavaScript 
+Sim
+Variáveis (const, let) 
+Sim
+Operadores 
+Sim
+Funções 
+Sim
+Listas 
+Sim
+Objetos 
+Sim
+useState 
+Sim
+StyleSheet 
+Sim
+Navegação 
+Sim
+SQLite 
+Sim
+
+
+
+FUNCIONALIDADES EXTRAS 
+• excluir gasto; 
+• editar gasto; 
+• filtro por categoria; 
+• cálculo do total de gastos; 
+• alerta de confirmação; 
+• ícones; 
+• tela “Sobre”; 
+• tema escuro; 
+• ordenação da lista; 
+• pesquisa por descrição; 
+• ScrollView; 
+ENTREGA
+O aluno deverá entregar: 
+• link do GitHub contendo: 
+o código-fonte completo; 
+o dependências; 
+o instruções de execução. 
+OBSERVAÇÕES IMPORTANTES 
+• O aplicativo deverá funcionar sem erros. • O projeto deverá estar organizado. • O código deverá ser legível. 
+• Aplicações idênticas terão a nota zerada.
